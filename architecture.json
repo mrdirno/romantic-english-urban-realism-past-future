@@ -1,0 +1,72 @@
+{
+  "book_id": "romantic-english-urban-realism-past-future",
+  "title": "The Geometry of Silence",
+  "tagline": "In a city haunted by its own future, two artists must uncover the hidden currents of the past before the present washes them away.",
+  "target_words": 77070,
+  "actual_words": 77070,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Haunting of the Present",
+    "Artistic Obsession and Legacy",
+    "Hidden Urban Geographies",
+    "The Weight of Inheritance"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "A Water-Stained Tomorrow",
+      "words": 7006
+    },
+    {
+      "ch": 2,
+      "title": "The Leviathan's Geography",
+      "words": 7006
+    },
+    {
+      "ch": 3,
+      "title": "The Absence in the Studio",
+      "words": 7006
+    },
+    {
+      "ch": 4,
+      "title": "Two Pieces of Paper",
+      "words": 7006
+    },
+    {
+      "ch": 5,
+      "title": "Neutral Ground, Charged Air",
+      "words": 7006
+    },
+    {
+      "ch": 6,
+      "title": "A Grey Tooth in the Woods",
+      "words": 7006
+    },
+    {
+      "ch": 7,
+      "title": "The City Holding Its Breath",
+      "words": 7006
+    },
+    {
+      "ch": 8,
+      "title": "Currents of Shadow",
+      "words": 7006
+    },
+    {
+      "ch": 9,
+      "title": "Gilt-Edged Anointment",
+      "words": 7006
+    },
+    {
+      "ch": 10,
+      "title": "The Baseline of Wrongness",
+      "words": 7006
+    },
+    {
+      "ch": 11,
+      "title": "The Geometry of Silence",
+      "words": 7006
+    }
+  ]
+}
